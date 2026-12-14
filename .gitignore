@@ -1,0 +1,40 @@
+# Unreal Engine
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+StagedBuilds/
+/Builds/
+/Packaged/
+/Releases/
+*.pak
+*.ucas
+*.utoc
+*.log
+
+# Local editor assets
+/Content/Developers/
+/Content/Collections/
+
+# IDEs and generated project files
+.vs/
+.vscode/
+.idea/
+*.sln
+*.slnx
+*.suo
+*.user
+*.opensdf
+*.sdf
+*.VC.db
+*.vcxproj*
+*.xcodeproj/
+*.xcworkspace/
+*.code-workspace
+
+# Operating system and local settings
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env
+.env.*
